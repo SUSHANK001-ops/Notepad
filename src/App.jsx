@@ -1,8 +1,11 @@
 import React from 'react'
+import Mainsection from './components/Mainsection'
 
 const App = () => {
   return (
-    <div className='bg-red-500'>App</div>
+    <div >
+      <Mainsection />
+    </div>
   )
 }
 
